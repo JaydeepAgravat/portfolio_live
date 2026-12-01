@@ -12,7 +12,7 @@ export const profile = {
   title: "React Native Engineer",
   headline: "I build mobile apps people depend on.",
   pitch:
-    "React Native engineer. I'm the only mobile engineer on a live quick-commerce app with 50K+ downloads: I rebuilt its customer app, maintain its rider app, and own every release on Android and iOS.",
+    "React Native engineer. I was the only mobile engineer on a live quick-commerce app with 50K+ downloads: I rebuilt its customer app, maintained its rider app, and owned every release on Android and iOS.",
   now: "Now learning German fintech: SEPA Instant, PSD2, BaFin",
   location: "Gujarat, India",
   availability: "Open to remote or relocation",
@@ -253,7 +253,7 @@ export const openSource = {
 };
 
 export const stats = [
-  { value: "50K+", label: "downloads on the app I own" },
+  { value: "50K+", label: "downloads on the app I owned" },
   { value: "11", label: "store releases in four months" },
   { value: "99.87%", label: "crash-free users" },
   { value: "17", label: "apps live on the Play Store and App Store" },
@@ -262,10 +262,10 @@ export const stats = [
 export const diarchgo = {
   company: "Diarch Group",
   role: "React Native Developer",
-  period: "Jun 2026 – Present",
+  period: "Jun 2026 – Oct 2026",
   place: "Remote",
   intro:
-    "DiarchGo is a live quick-commerce delivery service with 50K+ downloads, fulfilling orders every day from its own network of dark stores. I own both of its mobile apps, customer and rider, on Android and iOS.",
+    "DiarchGo is a live quick-commerce delivery service with 50K+ downloads, fulfilling orders every day from its own network of dark stores. I owned both of its mobile apps, customer and rider, on Android and iOS.",
   apps: [
     {
       name: "DiarchGo customer app",
@@ -293,7 +293,7 @@ export const diarchgo = {
         { value: "11", label: "store releases in four months" },
         { value: "99.87%", label: "crash-free users" },
       ],
-      body: "I own both apps on Android and iOS. The customer app holds 99.87% crash-free users (Google Play vitals, last 28 days). In the older app I hotfixed a crash on the cart screen and released the fix the same day, and fixed push notifications that were not reaching iOS customers or were arriving twice.",
+      body: "I owned both apps on Android and iOS. The customer app held 99.87% crash-free users (Google Play vitals, 28 days). In the older app I hotfixed a crash on the cart screen and released the fix the same day, and fixed push notifications that were not reaching iOS customers or were arriving twice.",
     },
     {
       title: "Rebuilt and launched the customer app",
@@ -366,12 +366,12 @@ export const experience = [
   {
     company: "Diarch Group",
     role: "React Native Developer",
-    period: "Jun 2026 – Present",
+    period: "Jun 2026 – Oct 2026",
     place: "Remote",
     summary:
       "DiarchGo, a live quick-commerce delivery service with 50K+ downloads, fulfilling orders every day from its own network of dark stores.",
     points: [
-      "Own the customer and rider apps on Android and iOS as the only mobile engineer: 11 store releases in four months, 99.87% crash-free users.",
+      "Owned the customer and rider apps on Android and iOS as the only mobile engineer: 11 store releases in four months, 99.87% crash-free users.",
       "Rebuilt the customer app from scratch and launched it: React Native 0.86 (New Architecture, Hermes), strict TypeScript, TanStack Query and Zustand.",
       "Cut JS blocking time from 7.7 s to 0.3 s and dropped frames from 20.8% to 6.1% in product lists.",
       "Cut the Google Maps bill from ₹80K to ₹25K a month across both apps.",
